@@ -13,3 +13,7 @@ bst is published on pypi which means it is a pip installable package. Activate t
 because this is a small package that is designed to fit needs as needed it will receive updates fairly often. To update simply use the command:
 
 `pip install --upgrade ben-sci-tools`
+
+# Current Features and Tools
+
+# Contributing
