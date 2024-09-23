@@ -16,4 +16,20 @@ because this is a small package that is designed to fit needs as needed it will 
 
 # Current Features and Tools
 
+xyz_atom
+
+xyz_molecule
+
+g16_input
+
+orca_input
+
+outfile_scrapers
+
+Lammps_output_reading
+
+plotting_formatting
+
+Color_Dictionaries
+
 # Contributing
